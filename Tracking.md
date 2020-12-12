@@ -5,3 +5,5 @@
 
 * TO-CHECK:
   * https://github.com/TensorSpeech/TensorFlowASR/issues/39
+  * https://github.com/TensorSpeech/TensorFlowASR/issues/50
+  * https://github.com/TensorSpeech/TensorFlowASR/issues/13
