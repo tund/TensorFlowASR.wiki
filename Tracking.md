@@ -1,0 +1,2 @@
+* Conformer loss: the loss must be around 0-15, you can not test the model if the model hasn't learnt anything. About how many epoch, in my example I placed 20 epochs to reach the WER 6%. https://github.com/TensorSpeech/TensorFlowASR/issues/65
+* 
